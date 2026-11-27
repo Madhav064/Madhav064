@@ -48,6 +48,7 @@
 |------------|----------------|----------|
 | **<a href="https://www.unipool.dev/" target="_blank">UniPool</a>** | UniPool helps the campus community coordinate shared travel - students find others going the same way and share a cab, auto, or Ola/Uber, splitting the fare between them.| <a href="https://www.unipool.dev/" target="_blank">Live Demo</a>|
 | **<a href="https://drive.google.com/file/d/1Rh_hKEBkfj5lWzRssIjVllOmPAf4XkEk/view?usp=sharing" target="_blank">ARIA</a>** | Developed ARIA, a multi-accent voice agent with accuracy across 5 distinct global English accents, as part of Accenture’s generative AI and agentic AI initiatives.| <a href="https://drive.google.com/file/d/1Rh_hKEBkfj5lWzRssIjVllOmPAf4XkEk/view?usp=sharing" target="_blank">Live Demo</a>|
+| **<a href="https://pokepet.tech/" target="_blank">PokePet</a>** | A free Windows desktop pet app: adopt an animated pixel pet from the website in one click and it lives on your screen, reacts when you pet it, and evolves the longer it stays. Built with Tauri (Rust), React, TypeScript and Next.js.| <a href="https://pokepet.tech/" target="_blank">Live Demo</a> · <a href="https://github.com/Madhav064/PokePet" target="_blank">Code</a>|
 
 ---
 
